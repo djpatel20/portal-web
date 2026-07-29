@@ -1,0 +1,24 @@
+.master-main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin: 1rem;
+  padding: 0;
+}
+
+.master-card {
+  border: 2px dotted rgb(232, 223, 223);
+  border-radius: 5px;
+}
+
+.master-title {
+  color: darkblue;
+  font-size: 28px;
+  margin: 0.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .master-main {
+    grid-template-columns: 1fr;
+  }
+}

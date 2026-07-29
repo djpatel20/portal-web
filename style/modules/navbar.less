@@ -1,0 +1,138 @@
+/* .navbar.css */
+.navbar {
+  background-color: whitesmoke;
+  padding: 10px 20px;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  height: 50px;
+
+  .navbar-content {
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+
+    ul {
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-item {
+      margin: 0;
+      align-items: center;
+      justify-content: space-between;
+
+      a {
+        color: black;
+        text-decoration: none;
+        margin-right: 28px;
+        font-size: medium;
+      }
+
+      a:hover {
+        font-weight: bold;
+      }
+
+      &.active a {
+        font-weight: 600;
+        border-bottom: 2px solid black;
+      }
+    }
+  }
+
+  .logo-image {
+    width: 150px;
+    height: 45px;
+    margin-right: 35px;
+  }
+
+  .sidebar-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+
+  @media screen and (max-width: 768px) {
+    .sidebar-toggle {
+      display: block;
+    }
+
+    .nav-links {
+      display: none;
+    }
+
+    .navbar-content {
+      flex-direction: row;
+    }
+
+    .sidebar {
+      display: block;
+    }
+  }
+}
+
+.dropdown-icon {
+  margin-right: 10px;
+}
+
+/* sidebar.css */
+.sidebar {
+  background-color: whitesmoke;
+  padding: 10px;
+  color: black;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+  margin: 0;
+}
+
+.navLink {
+  color: black;
+  text-decoration: none;
+  font-size: medium;
+  font-weight: bold;
+  display: block;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.arrow-icon {
+  font-size: 40px;
+  color: #696262;
+  cursor: pointer;
+  margin-right: 17px;
+  padding: 6px;
+  margin: 7px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.sidebar-logo-image {
+  width: 150px;
+  height: 45px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,48 @@
+/* ViewAssessment.module.css */
+.viewAssessmentContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.card {
+  width: 90%;
+  box-shadow: 3px 3px 7px rgb(179, 177, 177);
+}
+
+.card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.button-container {
+  align-self: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.hide-on-mobile {
+  display: none; /* Hide on screens less than 460px */
+}
+
+.hide-on-desktop {
+  display: none; /* Hide on screens greater than or equal to 460px */
+}
+
+/* Define a media query for screens less than 460px */
+@media (max-width: 460px) {
+  .desktop {
+    display: none; /* Hide on screens less than 460px */
+  }
+}
+
+/* Define a media query for screens greater than or equal to 460px */
+@media (min-width: 460px) {
+  .mobile {
+    display: none; /* Hide on screens greater than or equal to 460px */
+  }
+}

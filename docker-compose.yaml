@@ -1,0 +1,16 @@
+version: '3.7'
+services:
+  NSSA:
+    container_name: next-sigma-assessment-container
+    stdin_open: true
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: next-sigma-assessment:1.0
+    volumes:
+      - ./app-data:/opt/app/*
+    ports:
+      - 3031:3000
+    environment:
+      - NODE_ENV=production
+      # add env variables here

@@ -1,0 +1,70 @@
+@import '../variable.less';
+.tech-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#button-class1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 1rem;
+  font-size: 1rem;
+}
+
+.confirmationModal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 3rem 0 3rem 0;
+}
+
+.search-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  p {
+    font-weight: bold;
+    margin: 0;
+  }
+}
+
+.search-title-button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  button {
+    background-color: #702963;
+    color: white;
+  }
+}
+
+@media only screen and (max-width: 450px) {
+  #button-class1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.6rem 0.5rem;
+    font-size: 0.7rem;
+  }
+  .tech-header > p {
+    font-size: 22px;
+  }
+  .confirmationModal {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  .search-main {
+    display: flex;
+    flex-direction: column;
+  }
+  .search-title-button {
+    display: flex;
+    flex-direction: column;
+    button {
+      margin-bottom: 0.5rem;
+    }
+  }
+}

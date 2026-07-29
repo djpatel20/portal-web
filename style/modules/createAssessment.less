@@ -1,0 +1,96 @@
+/*CreateAssessment.module.css */
+
+.create-assessment-container {
+  margin: 16px;
+  padding: 16px;
+}
+
+.create-assessment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: #f0f0f0;
+}
+
+.create-assessment-content {
+  display: flex;
+  align-items: center;
+}
+
+.create-assessment-header-button {
+  margin-left: 8px;
+}
+
+.create-assessment-steps {
+  padding: 16px 0;
+}
+
+// .create-assessment-form {
+// margin: 16px;
+// }
+
+/* Style for Steps component */
+.ant-steps {
+  background-color: #f0f0f0;
+  padding: 1rem 1rem !important;
+}
+
+.ant-steps-item-title {
+  font-weight: bold;
+  color: #1890ff;
+}
+
+.ant-steps-item-description {
+  color: #555;
+}
+
+.ant-steps-item-process .ant-steps-item-icon {
+  background-color: #1890ff;
+}
+
+.ant-steps-item-wait .ant-steps-item-icon {
+  background-color: #ccc;
+}
+
+.ant-form-item-label {
+  font-weight: bold;
+}
+
+.ant-input {
+  width: 100%;
+}
+
+.assessment-question-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  p {
+    margin: 0;
+    color: darkblue;
+    font-size: 16px;
+    font-weight: 800;
+  }
+}
+
+.assessment-question-type {
+  width: 300px;
+}
+
+@media only screen and (max-width: 450px) {
+  .create-assessment-header {
+    display: flex;
+    flex-direction: column;
+  }
+  .assessment-question-title {
+    display: flex;
+    flex-direction: column;
+    p {
+      margin: 0 0 0.5rem 0;
+    }
+  }
+  .assessment-question-type {
+    width: 200px;
+  }
+}

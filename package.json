@@ -1,0 +1,70 @@
+{
+  "name": "sigma-assessment",
+  "version": "1.0.0",
+  "private": false,
+  "author": {
+    "name": "Harsh Dalsania"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prepare": "husky install",
+    "format": "prettier --write .",
+    "test-all": "yarn format && yarn lint && yarn build"
+  },
+  "dependencies": {
+    "@next/bundle-analyzer": "^13.5.4",
+    "@reduxjs/toolkit": "^1.9.5",
+    "@types/node": "18.15.11",
+    "@types/react": "18.0.34",
+    "@types/react-dom": "18.0.11",
+    "@types/react-transition-group": "^4.4.1",
+    "@zeit/next-css": "^1.0.1",
+    "@zeit/next-less": "^1.0.1",
+    "antd": "^5.10.0",
+    "axios": "^1.4.0",
+    "babel-plugin-import": "^1.13.8",
+    "dayjs": "^1.11.10",
+    "formik": "^2.4.3",
+    "less": "^4.2.0",
+    "moment": "^2.29.4",
+    "next": "13.2.3",
+    "next-auth": "^4.22.3",
+    "next-with-less": "^3.0.1",
+    "react": "18.2.0",
+    "react-cookie": "^4.1.1",
+    "react-dom": "18.2.0",
+    "react-icons": "^4.10.1",
+    "react-idle-timer": "^5.7.2",
+    "react-redux": "^8.1.2",
+    "yup": "^1.2.0"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.14.196",
+    "@types/yup": "^0.32.0",
+    "@typescript-eslint/eslint-plugin": "^6.2.1",
+    "@typescript-eslint/parser": "^6.2.1",
+    "eslint": "8.46.0",
+    "eslint-config-next": "13.4.12",
+    "husky": "^8.0.0",
+    "immutable": "^5.0.0-beta.4",
+    "less-loader": "^11.1.3",
+    "lodash": "^4.17.21",
+    "prettier": "^2.7.1",
+    "sass": "^1.58.3",
+    "typescript": "5.2.2"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "yarn test-all"
+    }
+  },
+  "engines": {
+    "npm": "please-use-yarn",
+    "yarn": "^1.22.10",
+    "node": "^18.17.0"
+  }
+}
